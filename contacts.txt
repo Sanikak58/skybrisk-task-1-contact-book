@@ -1,0 +1,3 @@
+name,phone,email
+Ada Lovelace,555-0101,ada@example.com
+Sanika,76767673467,sanika@gmail.com
